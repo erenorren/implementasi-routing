@@ -8,7 +8,6 @@ const server = http.createServer((req, res) => {
 
   console.log(`[${new Date().toLocaleTimeString()}] ${method} ${url}`);
 
-  // Routing manual sesuai modul
   if (url === '/' && method === 'GET') {
     res.writeHead(200, { 'Content-Type': 'text/html' });
     res.end('<h1>Halaman Utama</h1><p>Selamat datang di server Node.js + TypeScript!</p>');
@@ -28,7 +27,7 @@ const server = http.createServer((req, res) => {
     res.writeHead(201, { 'Content-Type': 'application/json' });
     res.end(JSON.stringify({ message: 'User berhasil dibuat (contoh)' }));
   }
-  // Latihan: parameter dinamis /users/:id (tambahan)
+
   else if (url?.startsWith('/users/') && method === 'GET') {
     const id = url.split('/')[2];
     res.writeHead(200, { 'Content-Type': 'application/json' });

@@ -33,7 +33,7 @@ const server = Bun.serve({
       return sendResponse("<h1> Halaman Utama (Bun)</h1><p>Selamat datang di server Bun + TypeScript!</p>");
     }
     else if (path === "/about" && method === "GET") {
-      return sendResponse("<h1>📄 Tentang Kami (Bun)</h1><p>Routing manual dengan Bun sangat mudah!</p>");
+      return sendResponse("<h1> Tentang Kami (Bun)</h1><p>Routing manual dengan Bun sangat mudah!</p>");
     }
     else if (path === "/api/users" && method === "GET") {
       return sendResponse(users, 200, "application/json");
